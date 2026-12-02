@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puzzle Adventure</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<main class="app">
+
+    <header class="topbar">
+        <div class="logo">🧩</div>
+        <div>
+            <p class="eyebrow">BRAIN CHALLENGE</p>
+            <h1>Puzzle <span>Adventure</span></h1>
+        </div>
+        <div class="top-tag" id="topLevel">LEVEL 1/10</div>
+    </header>
+
+    <section id="homeScreen" class="panel home-screen">
+        <div class="hero-icon">🌍</div>
+        <p class="eyebrow">EXPLORE • THINK • PLAY</p>
+
+        <h2>Jelajahi Dunia,<br>
+            <span>Susun Petualanganmu!</span>
+        </h2>
+
+        <p class="intro">
+            Pecahkan potongan gambar dan selesaikan 10 tantangan
+            seru dengan tingkat kesulitan yang terus meningkat.
+        </p>
+
+        <div class="features">
+            <span>🎯 10 Tantangan</span>
+            <span>⏱️ Tantangan Waktu</span>
+            <span>🏆 Kumpulkan Skor</span>
+        </div>
+
+        <button id="startBtn" class="primary-btn">
+            Mulai Petualangan →
+        </button>
+
+        <button id="howBtn" class="text-btn">
+            Cara Bermain
+        </button>
+    </section>
+
+    <section id="gameScreen" class="panel hidden">
+
+        <div class="game-heading">
+            <div>
+                <p class="eyebrow">PETUALANGAN BERLANJUT</p>
+                <h2 id="levelTitle">Level 1</h2>
+            </div>
+
+            <button id="restartBtn" class="small-btn">
+                ↻ Ulangi
+            </button>
+        </div>
+
+        <div class="level-progress">
+            <div id="levelProgressBar"></div>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <span>⏱️ WAKTU</span>
+                <strong id="timer">00:00</strong>
+            </div>
+
+            <div class="stat">
+                <span>⭐ SKOR</span>
+                <strong id="score">0</strong>
+            </div>
+
+            <div class="stat">
+                <span>🧩 BENAR</span>
+                <strong id="progress">0/9</strong>
+            </div>
+        </div>
+
+        <div class="section-label">
+            <span>🧩 PAPAN PUZZLE</span>
+            <span>Susun gambarnya</span>
+        </div>
+
+        <div id="board" class="board"></div>
+
+        <div class="section-label">
+            <span>🧩 POTONGAN GAMBAR</span>
+            <span>Tarik ke tempat yang cocok</span>
+        </div>
+
+        <div id="pieces" class="pieces"></div>
+
+        <p id="feedback" class="feedback">
+            Ayo susun potongan gambarnya!
+        </p>
+
+        <div class="game-actions">
+            <button id="hintBtn" class="secondary-btn">
+                💡 Petunjuk
+            </button>
+        </div>
+
+    </section>
+
+    <section id="resultScreen" class="panel result-screen hidden">
+
+        <div class="result-icon" id="resultIcon">🏆</div>
+
+        <p class="eyebrow" id="resultEyebrow">LEVEL SELESAI</p>
+
+        <h2 id="resultTitle">Luar Biasa!</h2>
+
+        <p class="intro" id="resultMessage">
+            Kamu berhasil menyelesaikan puzzle.
+        </p>
+
+        <div class="result-score">
+            <span>SKOR LEVEL INI</span>
+            <strong id="finalScore">0</strong>
+        </div>
+
+        <div class="result-details">
+            <div>
+                <span>Waktu</span>
+                <strong id="finalTime">00:00</strong>
+            </div>
+
+            <div>
+                <span>Langkah</span>
+                <strong id="finalMoves">0</strong>
+            </div>
+
+            <div>
+                <span>Total Skor</span>
+                <strong id="totalScore">0</strong>
+            </div>
+        </div>
+
+        <button id="nextBtn" class="primary-btn">
+            Level Berikutnya →
+        </button>
+
+        <button id="homeBtn" class="text-btn">
+            Kembali ke Halaman Utama
+        </button>
+
+    </section>
+
+    <footer>
+        PUZZLE ADVENTURE • EXPLORE YOUR BRAIN
+    </footer>
+
+</main>
+
+<dialog id="instructions">
+    <div class="dialog-content">
+
+        <button id="closeDialog" class="dialog-close">×</button>
+
+        <p class="eyebrow">GAME GUIDE</p>
+        <h2>Cara Bermain</h2>
+
+        <ol>
+            <li>Tekan dan tahan potongan gambar.</li>
+            <li>Tarik potongan ke kotak puzzle.</li>
+            <li>Jika benar, potongan akan terkunci.</li>
+            <li>Selesaikan semua potongan untuk lanjut ke level berikutnya.</li>
+        </ol>
+
+        <p class="dialog-note">
+            Selesaikan 10 level dan kumpulkan skor sebanyak mungkin!
+        </p>
+
+        <button id="gotItBtn" class="primary-btn">
+            Siap Bermain!
+        </button>
+
+    </div>
+</dialog>
+
+<script src="js/script.js"></script>
+</body>
+</html>
